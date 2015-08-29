@@ -2,3 +2,5 @@
 output
 .sass-cache
 *.swp
+config.bat
+node_modules
