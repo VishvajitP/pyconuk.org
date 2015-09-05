@@ -1,5 +1,8 @@
 #!/usr/bin/env python
 
+import utils.http_session
+import utils.transport
+import utils.session
 import datetime
 import errno
 import io
