@@ -1,5 +1,6 @@
 #!/usr/bin/env python
 
+import utils.session
 import datetime
 import errno
 import io
